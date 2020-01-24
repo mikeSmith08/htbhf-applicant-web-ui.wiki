@@ -1,4 +1,4 @@
-Each user [journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Creating-a-journey) is subject to strict flow control rules that determine how a user can move through the application.
+Each user [journey](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Creating-a-journey) is subject to strict flow control rules that determine how a user can move through the application.
 
 The application has three components that govern flow control:
 
@@ -8,7 +8,7 @@ The application has three components that govern flow control:
 
 ## Journey definition
 
-[Registering a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Creating-a-journey) defines a sequence of steps that forms the basis of the journey's flow control. The order of steps dictates the order that a user must progress through the application.
+[Registering a journey](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Creating-a-journey) defines a sequence of steps that forms the basis of the journey's flow control. The order of steps dictates the order that a user must progress through the application.
 
 The flow control of each journey is independent of any other registered journey.
 
@@ -20,7 +20,7 @@ Three routes are defined by default when a journey definition is registered:
 * `/terms-and-conditions`
 * `/confirm`
 
-These paths are also prefixed using the journey [`pathPrefix`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey#pathPrefix) property when a journey is registered.
+These paths are also prefixed using the journey [`pathPrefix`](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Defining-a-journey#pathPrefix) property when a journey is registered.
 
 ## Journey middleware
 
@@ -38,7 +38,7 @@ This middleware is not configurable and always applied to every route.
 
 ### Optional middleware
 
-This middleware is defined when a step is registered and enables unique behaviour for each step. This middleware is optional for each step. See [defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step) for more information.
+This middleware is defined when a step is registered and enables unique behaviour for each step. This middleware is optional for each step. See [defining a step](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Defining-a-step) for more information.
 
 ## State machine
 
@@ -63,7 +63,7 @@ These actions are dispatched at various points during the request / response pip
 
 ### Directly setting state for a journey
 
-Custom middleware should not call the state machine directly. This is the domain of the constant middleware. The [step schema](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step#schema) provides an API that abstracts knowledge of the state machine away from the step's optional middleware.
+Custom middleware should not call the state machine directly. This is the domain of the constant middleware. The [step schema](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Defining-a-step#schema) provides an API that abstracts knowledge of the state machine away from the step's optional middleware.
 
 It is however possible to call the state machine or set the state of the journey directly from a step's optional middleware:
 
