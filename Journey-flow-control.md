@@ -24,7 +24,7 @@ These paths are also prefixed using the journey [`pathPrefix`](https://github.co
 
 ## Journey middleware
 
-A [series of middleware](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/flow-control/middleware) is applied to each route registered for a journey. Every time a journey route is requested the request is piped through this middleware.
+A [series of middleware](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/web/routes/application/flow-control/middleware) is applied to each route registered for a journey. Every time a journey route is requested the request is piped through this middleware.
 
 The application uses `POST -> REDIRECT -> GET` for handling requests to journey routes. The registered middleware is slightly different for `GET` and `POST` requests.
 
@@ -48,7 +48,7 @@ A journey has a lifecycle that consists of three possible states:
 - `IN_REVIEW`
 - `COMPLETED`
 
-When a journey route is requested, the middleware will query the [state machine](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/flow-control/state-machine) to find out what actions are allowed given the active state of the journey. The state machine in turn accesses the session to return a suitable response to the calling code.
+When a journey route is requested, the middleware will query the [state machine](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/web/routes/application/flow-control/state-machine) to find out what actions are allowed given the active state of the journey. The state machine in turn accesses the session to return a suitable response to the calling code.
 
 The state machine has 6 valid actions:
 

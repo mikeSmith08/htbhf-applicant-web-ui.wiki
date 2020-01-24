@@ -66,7 +66,7 @@ npm install
 
 ## Setting environment variables
 
-Before starting the application or running tests, ensure that the correct environment variables have been set. A list of required environment variables can be found in [`sample.env`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/sample.env).
+Before starting the application or running tests, ensure that the correct environment variables have been set. A list of required environment variables can be found in [`sample.env`](https://github.com/mikeSmith08/htbhf-applicant-web-ui/blob/master/sample.env).
 
 To run the app locally, duplicate `sample.env` and rename to `.env`. [`dotenv`](https://www.npmjs.com/package/dotenv) will then use the `.env` file to set local environment variables. It is important that `.env` is never committed to the code repository as it may contain sensitive data.
 
@@ -86,4 +86,4 @@ Alternatively the application can be built and run using a single command that u
 npm run start:dev
 ```
 
-_* N.B. The `build` target is automatically run in the `postinstall` hook defined in [`package.json`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/package.json). This is useful for building the project during deployment._
+_* N.B. The `build` target is automatically run in the `postinstall` hook defined in [`package.json`](https://github.com/mikeSmith08/htbhf-applicant-web-ui/blob/master/package.json). This is useful for building the project during deployment._

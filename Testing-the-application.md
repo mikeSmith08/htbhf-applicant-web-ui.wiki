@@ -39,7 +39,7 @@ Acceptance & compatibility tests are provided by a separate repository [`htbhf-a
 
 ### Setting the acceptance tests version number
 
-The application can be configured to run a certain version of `htbhf-acceptance-tests` by setting a version number in [`test_versions.properties`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/test_versions.properties).
+The application can be configured to run a certain version of `htbhf-acceptance-tests` by setting a version number in [`test_versions.properties`](https://github.com/mikeSmith08/htbhf-applicant-web-ui/blob/master/test_versions.properties).
 
 ### Running acceptance tests locally
 
@@ -61,13 +61,13 @@ Performance tests are provided by a separate repository [`htbhf-performance-test
 
 ### Setting the performance tests version number
 
-The application can be configured to run a certain version of `htbhf-performance-tests` by setting a version number in [`test_versions.properties`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/test_versions.properties).
+The application can be configured to run a certain version of `htbhf-performance-tests` by setting a version number in [`test_versions.properties`](https://github.com/mikeSmith08/htbhf-applicant-web-ui/blob/master/test_versions.properties).
 
 ### A11y tests
 
 The application uses [Pa11y](https://pa11y.org/) and [Wiremock](http://wiremock.org/) to run a11y tests.
 
-A11y tests are defined in [`test/a11y/tests` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/test/a11y/tests). A test is defined as an array of javascript objects that represent the pages to be tested. This allows the tests to progress through a journey, iteratively testing each page.
+A11y tests are defined in [`test/a11y/tests` directory](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/test/a11y/tests). A test is defined as an array of javascript objects that represent the pages to be tested. This allows the tests to progress through a journey, iteratively testing each page.
 
 A page object is defined using the following schema:
 

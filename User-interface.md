@@ -8,7 +8,7 @@ The application implements the GOV.UK design system. Visit the project website [
 
 ## Templates
 
-All templates for rendering the user interface are located in the [`views` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/views).
+All templates for rendering the user interface are located in the [`views` directory](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/web/views).
 
 ### Components
 
@@ -22,7 +22,7 @@ GOV.UK provide Nunjucks implementations for all of the design system components.
 
 #### Custom components
 
-Custom components should be created as macros inside the [`/views/macros` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/views/macros). The convention is to namespace a custom macro with `htbhf-` allowing easy distinction between GOV.UK and custom components. e.g:
+Custom components should be created as macros inside the [`/views/macros` directory](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/web/views/macros). The convention is to namespace a custom macro with `htbhf-` allowing easy distinction between GOV.UK and custom components. e.g:
 ```
 // views/macros/htbhf-my-component.njk
 
@@ -35,7 +35,7 @@ Custom components should be created as macros inside the [`/views/macros` direct
 
 ## Styles
 
-Custom styles are located in the [`assets/sass` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/assets/sass)
+Custom styles are located in the [`assets/sass` directory](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/web/assets/sass)
 
 #### CSS structure
 

@@ -1,4 +1,4 @@
-Flow based user [journeys](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey) are composed of one or more **steps**. All steps are located in the [`steps` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/steps).
+Flow based user [journeys](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Defining-a-journey) are composed of one or more **steps**. All steps are located in the [`steps` directory](https://github.com/mikeSmith08/htbhf-applicant-web-ui/tree/master/src/web/routes/application/steps).
 
 ## Schema
 
@@ -17,7 +17,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | [`isNavigable`](#isNavigable) _optional_ | (req) => boolean | A function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
 | [`contentSummary`](#contentSummary) _optional_ | (req) => { key: string, value: string } | A function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
 | [`requestBody`](#requestBody) _optional_ | (session) => {} | A function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
-| `toggle` _optional_ | string | A key for [feature toggling](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Feature-toggle) the step |
+| `toggle` _optional_ | string | A key for [feature toggling](https://github.com/mikeSmith08/htbhf-applicant-web-ui/wiki/Feature-toggle) the step |
 | `shouldInvalidateReview` _optional_ | (claim) => boolean | A function that takes the claim object stored in session and returns a boolean to determine if the application state should be set to IN_PROGRESS | 
 
 ### `next`
